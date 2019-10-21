@@ -1,5 +1,4 @@
-js```
-
+```js
 //Types of blood
 let bloodType = {
   id: 1,
